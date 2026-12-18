@@ -1,0 +1,18 @@
+# Python ve sanal ortam
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Büyük veri seti görselleri ve model önbellekleri
+data/fashion_dataset/images/
+models/fashionclip_embeddings.pt
+models/fashionclip_finetuned/model.safetensors
+*.zip
+
+# İşletim sistemi ve IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
