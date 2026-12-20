@@ -1,0 +1,214 @@
+{
+  "articleType": {
+    "label2id": {
+      "Backpacks": 0,
+      "Belts": 1,
+      "Caps": 2,
+      "Cardigans": 3,
+      "Casual Shoes": 4,
+      "Coats": 5,
+      "Dresses": 6,
+      "Flats": 7,
+      "Flip Flops": 8,
+      "Formal Shoes": 9,
+      "Handbags": 10,
+      "Heels": 11,
+      "Jackets": 12,
+      "Jeans": 13,
+      "Kurtas": 14,
+      "Sandals": 15,
+      "Scarves": 16,
+      "Shirts": 17,
+      "Shorts": 18,
+      "Skirts": 19,
+      "Socks": 20,
+      "Sports Shoes": 21,
+      "Sunglasses": 22,
+      "Sweaters": 23,
+      "Sweatshirts": 24,
+      "Ties": 25,
+      "Tops": 26,
+      "Track Pants": 27,
+      "Trousers": 28,
+      "Tshirts": 29,
+      "Wallets": 30,
+      "Watches": 31
+    },
+    "id2label": {
+      "0": "Backpacks",
+      "1": "Belts",
+      "2": "Caps",
+      "3": "Cardigans",
+      "4": "Casual Shoes",
+      "5": "Coats",
+      "6": "Dresses",
+      "7": "Flats",
+      "8": "Flip Flops",
+      "9": "Formal Shoes",
+      "10": "Handbags",
+      "11": "Heels",
+      "12": "Jackets",
+      "13": "Jeans",
+      "14": "Kurtas",
+      "15": "Sandals",
+      "16": "Scarves",
+      "17": "Shirts",
+      "18": "Shorts",
+      "19": "Skirts",
+      "20": "Socks",
+      "21": "Sports Shoes",
+      "22": "Sunglasses",
+      "23": "Sweaters",
+      "24": "Sweatshirts",
+      "25": "Ties",
+      "26": "Tops",
+      "27": "Track Pants",
+      "28": "Trousers",
+      "29": "Tshirts",
+      "30": "Wallets",
+      "31": "Watches"
+    }
+  },
+  "baseColour": {
+    "label2id": {
+      "Beige": 0,
+      "Black": 1,
+      "Blue": 2,
+      "Brown": 3,
+      "Green": 4,
+      "Grey": 5,
+      "Maroon": 6,
+      "Multi": 7,
+      "Navy Blue": 8,
+      "Olive": 9,
+      "Orange": 10,
+      "Pink": 11,
+      "Purple": 12,
+      "Red": 13,
+      "White": 14,
+      "Yellow": 15
+    },
+    "id2label": {
+      "0": "Beige",
+      "1": "Black",
+      "2": "Blue",
+      "3": "Brown",
+      "4": "Green",
+      "5": "Grey",
+      "6": "Maroon",
+      "7": "Multi",
+      "8": "Navy Blue",
+      "9": "Olive",
+      "10": "Orange",
+      "11": "Pink",
+      "12": "Purple",
+      "13": "Red",
+      "14": "White",
+      "15": "Yellow"
+    }
+  },
+  "season": {
+    "label2id": {
+      "Fall": 0,
+      "Spring": 1,
+      "Summer": 2,
+      "Winter": 3
+    },
+    "id2label": {
+      "0": "Fall",
+      "1": "Spring",
+      "2": "Summer",
+      "3": "Winter"
+    }
+  },
+  "usage": {
+    "label2id": {
+      "Casual": 0,
+      "Ethnic": 1,
+      "Formal": 2,
+      "Party": 3,
+      "Smart Casual": 4,
+      "Sports": 5
+    },
+    "id2label": {
+      "0": "Casual",
+      "1": "Ethnic",
+      "2": "Formal",
+      "3": "Party",
+      "4": "Smart Casual",
+      "5": "Sports"
+    }
+  },
+  "gender": {
+    "label2id": {
+      "Boys": 0,
+      "Girls": 1,
+      "Men": 2,
+      "Unisex": 3,
+      "Women": 4
+    },
+    "id2label": {
+      "0": "Boys",
+      "1": "Girls",
+      "2": "Men",
+      "3": "Unisex",
+      "4": "Women"
+    }
+  },
+  "sleeve_length": {
+    "label2id": {
+      "Long Sleeve": 0,
+      "Short Sleeve": 1,
+      "Sleeveless": 2,
+      "Three-Quarter": 3
+    },
+    "id2label": {
+      "0": "Long Sleeve",
+      "1": "Short Sleeve",
+      "2": "Sleeveless",
+      "3": "Three-Quarter"
+    }
+  },
+  "pattern": {
+    "label2id": {
+      "Animal Print": 0,
+      "Floral": 1,
+      "Graphic": 2,
+      "Plaid": 3,
+      "Polka Dot": 4,
+      "Solid": 5,
+      "Striped": 6
+    },
+    "id2label": {
+      "0": "Animal Print",
+      "1": "Floral",
+      "2": "Graphic",
+      "3": "Plaid",
+      "4": "Polka Dot",
+      "5": "Solid",
+      "6": "Striped"
+    }
+  },
+  "fabric": {
+    "label2id": {
+      "Cotton": 0,
+      "Denim": 1,
+      "Knit": 2,
+      "Leather": 3,
+      "Linen": 4,
+      "Satin": 5,
+      "Velvet": 6,
+      "Wool": 7
+    },
+    "id2label": {
+      "0": "Cotton",
+      "1": "Denim",
+      "2": "Knit",
+      "3": "Leather",
+      "4": "Linen",
+      "5": "Satin",
+      "6": "Velvet",
+      "7": "Wool"
+    }
+  }
+}
