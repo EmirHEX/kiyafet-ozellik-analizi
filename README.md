@@ -46,12 +46,13 @@ Model, **4 farklı HD moda veri setinin** birleştirilmesiyle oluşan toplam **1
 
 ---
 
-## 🚧 Aktif Geliştirilmekte Olan Özellik: Kurumsal REST API (`api.py`)
+## 🌐 Kurumsal REST API (`api.py`)
 
-E-ticaret şirketlerinin ve harici sistemlerin ürün fotoğraflarını göndererek doğrudan yapılandırılmış JSON etiketleri alabilmesi için **FastAPI** tabanlı bir REST API modülü geliştirilmektedir:
+E-ticaret şirketlerinin ve harici sistemlerin ürün fotoğraflarını göndererek doğrudan yapılandırılmış JSON etiketleri alabilmesi için **FastAPI** tabanlı REST API modülü eklendi:
 
 - **`GET /health`** — Servis ve model durum kontrolü
-- **`POST /analyze`** — `X-API-Key` doğrulaması ile görsel alır; özet, etiketler, 9 özellik, baskın renkler ve doku metriklerini JSON olarak döndürür.
+- **`POST /analyze`** — `X-API-Key` doğrulaması ile tek görseli analiz eder (`sure_ms`, özet, etiketler, 9 özellik, baskın renkler, doku metrikleri)
+- **`POST /analyze/batch`** — Tek istekte en fazla 20 görseli toplu analiz edip JSON listesi döndürür (CORS destekli, 10 MB dosya korumalı)
 
 ```bash
 pip install fastapi uvicorn
@@ -71,7 +72,7 @@ curl -X POST "http://localhost:8000/analyze" \
 
 ```text
 ├── app.py                  # 4 sekmeli Streamlit web arayüzü
-├── api.py                  # [Geliştirilmekte] Şirketlere yönelik FastAPI REST servisi
+├── api.py                  # Şirketlere yönelik FastAPI REST servisi (/analyze, /analyze/batch)
 ├── config.py               # Yollar, hiperparametreler, Türkçe etiket sözlükleri ve promptlar
 ├── colab_finetune.ipynb    # A100 GPU 4-veri setli Full End-to-End Fine-Tuning defteri
 ├── requirements.txt        # Python bağımlılıkları
