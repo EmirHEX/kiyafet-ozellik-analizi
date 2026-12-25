@@ -23,7 +23,8 @@ Yüklenen bir kıyafet veya moda ürünü fotoğrafından **9 temel özelliği**
 
 ## 📊 Veri Seti ve A100 Eğitim Sonuçları
 
-- **Temel Önceden Eğitilmiş Model:** [`patrickjohncyh/fashion-clip`](https://huggingface.co/patrickjohncyh/fashion-clip) *(Hugging Face)*
+- **Eğitilmiş A100 Model Ağırlıklarımız (v1.0.0 — 514 MB):** [GitHub Release (`kiyafet_colab_models.zip`)](https://github.com/EmirHEX/kiyafet-ozellik-analizi/releases/tag/v1.0.0) — Fine-tune edilmiş `FashionCLIP` (`model.safetensors`) + 8 başlıklı `MultiTaskFashionNet` (`fashion_multihead.pt`) ağırlıkları. *(Doğrudan indirmek için: [kiyafet_colab_models.zip](https://github.com/EmirHEX/kiyafet-ozellik-analizi/releases/download/v1.0.0/kiyafet_colab_models.zip) — zip içindeki `models/` klasörünü proje kök dizinine çıkarmanız yeterlidir.)*
+- **Temel Önceden Eğitilmiş Omurga:** [`patrickjohncyh/fashion-clip`](https://huggingface.co/patrickjohncyh/fashion-clip) *(Hugging Face)*
 - **Birleştirilen 4 Hazır HD Veri Seti** — Toplam **125.755 görsel** (*Eğitim: 108.149 / Doğrulama: 8.803 / Test: 8.803*), **NVIDIA A100 GPU** üzerinde 2 aşamalı **Full End-to-End Fine-Tuning** (4 Epoch Warmup + 25 Epoch 12-Blok ViT Fine-Tuning, BF16, 2× TTA) ile eğitilmiştir:
   - [`Marqo/deepfashion-inshop`](https://huggingface.co/datasets/Marqo/deepfashion-inshop) — 46.247 gerçek mankenli görsel
   - [`benitomartin/fashion-product-images-small-384x512`](https://huggingface.co/datasets/benitomartin/fashion-product-images-small-384x512) — 35.598 HD e-ticaret görseli
