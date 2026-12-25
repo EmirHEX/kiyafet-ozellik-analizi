@@ -15,7 +15,7 @@ Yüklenen bir kıyafet veya moda ürünü fotoğrafından **9 temel özelliği**
    - **48-Boyutlu Renk Histogramı:** Ön plan HSV + CIELAB dağılımını çıkarıp derin öğrenme modeline ek öznitelik olarak aktarır.
 
 2. **Hibrit Derin Öğrenme (`src/model.py` — PyTorch & FashionCLIP)**
-   - **FashionCLIP (`ViT-B/32`):** Görselden 512 boyutlu anlamsal gömme (*embedding*) çıkarır; yaka tipi ve kalıp gibi detaylar için sıfır-atışlı (*Zero-Shot*) tahmin üretir.
+   - **Hazır Önceden Eğitilmiş Model — [FashionCLIP (`patrickjohncyh/fashion-clip`)](https://huggingface.co/patrickjohncyh/fashion-clip) (`ViT-B/32`):** Görselden 512 boyutlu anlamsal gömme (*embedding*) çıkarır; yaka tipi ve kalıp gibi detaylar için sıfır-atışlı (*Zero-Shot*) tahmin üretir.
    - **MultiTaskFashionNet (`560-dim → 8 Başlık`):** `512 (FashionCLIP) + 48 (OpenCV Renk Histogramı)` birleşik vektöründen tek geçişte çoklu görev sınıflandırması yapar.
    - **Kategoriye Duyarlı Filtreleme:** Alt giyim (*pantolon, şort, eşofman altı, etek*) ve ayakkabı/aksesuar kategorilerinde yaka tipi ve kol boyu otomatik olarak filtrelenir.
 
@@ -23,12 +23,12 @@ Yüklenen bir kıyafet veya moda ürünü fotoğrafından **9 temel özelliği**
 
 ## 📊 Veri Seti ve A100 Eğitim Sonuçları
 
-Model, **4 farklı HD moda veri setinin** birleştirilmesiyle oluşan toplam **125.755 görsel** (*Eğitim: 108.149 / Doğrulama: 8.803 / Test: 8.803*) üzerinde **NVIDIA A100 GPU** ile 2 aşamalı **Full End-to-End Fine-Tuning** (4 Epoch Warmup + 25 Epoch 12-Blok ViT Fine-Tuning, BF16, 2× TTA) uygulanarak eğitilmiştir:
-
-- `Marqo/deepfashion-inshop` — 46.247 gerçek mankenli görsel
-- `benitomartin/fashion-product-images-small-384x512` — 35.598 HD e-ticaret görseli
-- `detection-datasets/fashionpedia` — 32.000 gerçek sokak/moda HD kıyafet kırpımı
-- `tomytjandra/h-and-m-fashion-caption-12k` — 11.910 Ultra-HD H&M görseli
+- **Temel Önceden Eğitilmiş Model:** [`patrickjohncyh/fashion-clip`](https://huggingface.co/patrickjohncyh/fashion-clip) *(Hugging Face)*
+- **Birleştirilen 4 Hazır HD Veri Seti** — Toplam **125.755 görsel** (*Eğitim: 108.149 / Doğrulama: 8.803 / Test: 8.803*), **NVIDIA A100 GPU** üzerinde 2 aşamalı **Full End-to-End Fine-Tuning** (4 Epoch Warmup + 25 Epoch 12-Blok ViT Fine-Tuning, BF16, 2× TTA) ile eğitilmiştir:
+  - [`Marqo/deepfashion-inshop`](https://huggingface.co/datasets/Marqo/deepfashion-inshop) — 46.247 gerçek mankenli görsel
+  - [`benitomartin/fashion-product-images-small-384x512`](https://huggingface.co/datasets/benitomartin/fashion-product-images-small-384x512) — 35.598 HD e-ticaret görseli
+  - [`detection-datasets/fashionpedia`](https://huggingface.co/datasets/detection-datasets/fashionpedia) — 32.000 gerçek sokak/moda HD kıyafet kırpımı
+  - [`tomytjandra/h-and-m-fashion-caption-12k`](https://huggingface.co/datasets/tomytjandra/h-and-m-fashion-caption-12k) — 11.910 Ultra-HD H&M görseli
 
 ### Test Kümesi Sonuçları (`N = 8.803`, 2× TTA)
 
